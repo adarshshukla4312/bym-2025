@@ -44,56 +44,18 @@
   box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
 }
 
-/* Youth Summit specific styling */
+/* Youth Summit specific styling - removed overlay effect */
 .event-card.youth-summit {
-  /* Inherits all styles from .event-card but can be customized if needed */
+  /* Inherits all styles from .event-card */
 }
 
-/* Button container for overlay effect */
+/* Button container - hidden */
 .button-container {
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  background: rgba(92, 165, 238, 0.9); /* #5ca5ee overlay color */
-  border-radius: 50px;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: 20px;
-  opacity: 0;
-  transition: opacity 0.3s ease;
-  pointer-events: none;
-}
-
-.event-card.youth-summit:hover .button-container {
-  opacity: 1;
-  pointer-events: all;
+  display: none;
 }
 
 .event-button {
-  background-color: rgba(255, 255, 255, 0.9);
-  color: #1e293b;
-  border: none;
-  border-radius: 30px;
-  padding: 10px 20px;
-  font-size: 14px;
-  font-weight: 500;
-  cursor: pointer;
-  transition: all 0.3s ease;
-  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
-}
-
-.event-button:hover {
-  background-color: white;
-  transform: translateY(-2px);
-  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
-}
-
-/* Hide the event name when buttons are shown */
-.event-card.youth-summit:hover .event-name {
-  opacity: 0;
+  display: none;
 }
 
 .event-name {
@@ -102,4 +64,15 @@
   text-align: center;
   font-size: 16px;
   font-weight: 500;
+}
+
+.heads{
+  color: black;
+}
+
+p{
+  margin: 7px;
+}
+#imaage{ 
+  margin-top: 18vh;
 }
